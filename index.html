@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <title>LEONAR CYBER TOOLS V3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">L</div>
+        <div>
+          <h2>LEONAR</h2>
+          <small>CYBER TOOLS V3</small>
+        </div>
+      </div>
+
+      <p class="nav-title">MAIN MENU</p>
+      <button class="nav active" data-page="dashboard">⌂ Dashboard</button>
+      <button class="nav" data-page="website">◎ Website Audit</button>
+      <button class="nav" data-page="hash">⌘ Hash Analyzer</button>
+      <button class="nav" data-page="cve">⚠ CVE Intelligence</button>
+      <button class="nav" data-page="lab">◈ Security Lab</button>
+      <button class="nav" data-page="reports">▤ Reports</button>
+
+      <div class="sidebar-bottom">
+        <span class="online-dot"></span> SYSTEM ONLINE
+        <small>Version 3.0.0</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <small>SECURITY OPERATIONS CENTER</small>
+          <h2 id="pageTitle">Dashboard</h2>
+        </div>
+        <div class="status">● PROTECTED MODE</div>
+      </header>
+
+      <section id="dashboard" class="page active">
+        <div class="hero">
+          <div>
+            <span class="eyebrow">WELCOME TO LEONAR</span>
+            <h1>Cyber Security<br><span>Command Center</span></h1>
+            <p>منصة تحليل ومراقبة الأمن السيبراني.</p>
+          </div>
+          <div class="hero-symbol">⌘</div>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <small>TOOLS</small><h2>06</h2>
+            <span>Security Modules</span>
+          </div>
+          <div class="stat">
+            <small>SCAN HISTORY</small><h2 id="scanCount">00</h2>
+            <span>Local Operations</span>
+          </div>
+          <div class="stat">
+            <small>PLATFORM</small><h2>V3</h2>
+            <span>Active Version</span>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <h3>Security Modules</h3>
+          <span>AVAILABLE TOOLS</span>
+        </div>
+
+        <div class="modules">
+          <article class="module" data-open="website">
+            <b>◎</b><h3>Website Audit</h3>
+            <p>تحليل بنية الروابط وإعدادات الحماية.</p>
+          </article>
+          <article class="module" data-open="hash">
+            <b>⌘</b><h3>Hash Analyzer</h3>
+            <p>حساب بصمات الملفات والنصوص.</p>
+          </article>
+          <article class="module" data-open="cve">
+            <b>⚠</b><h3>CVE Intelligence</h3>
+            <p>البحث في قاعدة الثغرات المعروفة.</p>
+          </article>
+          <article class="module" data-open="lab">
+            <b>◈</b><h3>Security Lab</h3>
+            <p>تجارب تعليمية ومحاكاة آمنة.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="website" class="page">
+        <div class="panel">
+          <h2>Website Security Audit</h2>
+          <p>تحليل تركيب رابط الموقع محلياً دون إرسال طلب إليه.</p>
+          <input id="urlInput" placeholder="https://example.com">
+          <button id="urlScan" class="primary">Analyze URL</button>
+          <pre id="urlResult" class="result">Waiting for input...</pre>
+        </div>
+        <div class="panel">
+          <h3>Security Audit Checklist</h3>
+          <ul>
+            <li>HTTPS enabled</li>
+            <li>Security headers review</li>
+            <li>Certificate validity — requires server-side check</li>
+            <li>DNS configuration — requires DNS lookup service</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="hash" class="page">
+        <div class="panel">
+          <h2>Hash Analyzer</h2>
+          <textarea id="hashInput" placeholder="Enter sample text..."></textarea>
+          <button id="hashButton" class="primary">Generate SHA-256</button>
+          <pre id="hashResult" class="result">Hash output...</pre>
+        </div>
+      </section>
+
+      <section id="cve" class="page">
+        <div class="panel">
+          <h2>CVE Intelligence</h2>
+          <p>البحث في قاعدة بيانات الثغرات العامة.</p>
+          <input id="cveInput" placeholder="Example: CVE-2024-...">
+          <button id="cveButton" class="primary">Search CVE</button>
+          <div id="cveResult" class="result">Enter a CVE identifier.</div>
+          <small>يتطلب اتصالاً بالإنترنت للوصول إلى قاعدة NVD.</small>
+        </div>
+      </section>
+
+      <section id="lab" class="page">
+        <div class="panel">
+          <h2>Security Simulation Lab</h2>
+          <p>مختبر تدريبي يحاكي تقييم المخاطر دون استهداف أنظمة حقيقية.</p>
+          <div class="lab-item">
+            <span>Weak Password Policy</span>
+            <button class="secondary" data-test="password">Run Simulation</button>
+          </div>
+          <div class="lab-item">
+            <span>Missing Security Headers</span>
+            <button class="secondary" data-test="headers">Run Simulation</button>
+          </div>
+          <div class="lab-item">
+            <span>Excessive User Permissions</span>
+            <button class="secondary" data-test="permissions">Run Simulation</button>
+          </div>
+          <pre id="labResult" class="result">Select a simulation...</pre>
+        </div>
+      </section>
+
+      <section id="reports" class="page">
+        <div class="panel">
+          <h2>Security Reports</h2>
+          <p>سجل نتائج الأدوات المنفذة في هذه الجلسة.</p>
+          <div id="reportList"></div>
+          <button id="exportButton" class="primary">Export JSON Report</button>
+        </div>
+      </section>
+
+      <footer>LEONAR CYBER TOOLS © 2026 · DEFENSIVE SECURITY</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
